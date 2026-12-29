@@ -11,7 +11,10 @@
 │   ├── coding-general.md    # 跨語言通用寫碼與安全規範
 │   └── git.md               # Git 操作限制與 Conventional Commits 規範
 └── templates/
-    └── .editorconfig        # 跨語言通用排版設定範本（複製到專案根目錄使用）
+    ├── .editorconfig        # 跨語言通用排版設定範本（複製到專案根目錄使用）
+    ├── .prettierrc          # 前端 Prettier 排版設定範本（JS / TS / Angular / HTML / CSS）
+    ├── ruff.toml            # Python Ruff Linter & Formatter 範本
+    └── checkstyle.xml       # Java Checkstyle 靜態檢查範本（4 spaces / 120 chars）
 ```
 
 > 後續將依需求在 `languages/` 補充各語言／框架專屬規範。
