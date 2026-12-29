@@ -28,6 +28,8 @@
 - **檢查 `None` 一律使用身份比較**：必須寫 `is None` / `is not None`，禁止使用 `== None` 或 `!= None`。
 - **禁止萬用匯入**：不得使用 `from module import *`。
 
-## 5. 驗證工具鏈
+## 5. 執行環境與驗證工具鏈（uv）
 
-- 修改完成後，必須執行專案既有的檢查與測試（例如 `ruff check`、`ruff format --check`、`mypy`、`pytest`）並確認全部通過。
+- 套件管理、腳本執行與測試一律使用 **`uv`**（例如 `uv run`、`uv sync`、`uv add`）。
+- **禁止**直接使用裸 `python`、`pip`、`pip install`、`poetry` 或手動啟用 virtualenv。
+- 修改完成後，必須透過 `uv run` 執行專案既有的檢查與測試（例如 `uv run ruff check`、`uv run ruff format --check`、`uv run mypy`、`uv run pytest`）並確認全部通過。
