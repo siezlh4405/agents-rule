@@ -7,9 +7,11 @@
 ```text
 .
 ├── README.md
-└── base/
-    ├── coding-general.md    # 跨語言通用寫碼與安全規範
-    └── git.md               # Git 操作限制與 Conventional Commits 規範
+├── base/
+│   ├── coding-general.md    # 跨語言通用寫碼與安全規範
+│   └── git.md               # Git 操作限制與 Conventional Commits 規範
+└── templates/
+    └── .editorconfig        # 跨語言通用排版設定範本（複製到專案根目錄使用）
 ```
 
 > 後續將依需求在 `languages/` 補充各語言／框架專屬規範。
