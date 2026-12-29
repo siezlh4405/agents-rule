@@ -56,5 +56,10 @@
   - Google Style Guides、SonarQube 認知複雜度規則
   - OWASP Top 10 & OWASP Cheat Sheet Series（Injection、XSS、Secrets、Error Handling & Logging）
   - AI Coding Agent 最佳實踐（Anthropic / OpenAI `AGENTS.md` 指南）
+- **各語言規範參考**：
+  - **Python**：PEP 8、PEP 484 / 585 / 604、Google Python Style Guide、Ruff / flake8-bugbear
+  - **Angular & TypeScript**：Angular 官方 Style Guide & 現代文件（Standalone / Control Flow / Signals）、TypeScript Strict Mode、RxJS Best Practices
+  - **Java**：*Effective Java*（3rd Edition）、Google Java Style Guide、Spring 官方文件
+  - **HTML & CSS**：MDN Web Docs、W3C WCAG 2.1（AA）、Google HTML/CSS Style Guide
 - **搭配建議**：本庫預設與 Global 行為規範（如 `andrej-karpathy-skills`）互補使用，不重複定義思考流程、簡潔原則與修改範圍限制。
 
