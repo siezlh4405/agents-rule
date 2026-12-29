@@ -11,15 +11,15 @@
 ## 2. 型別與資料模型
 
 - 所有公開函式、方法的參數與回傳值必須加上 Type Hints。
-- **禁止**濫用 `Any`；僅在與動態外部資料邊界互動時使用，並盡速轉為明確型別。
+- **禁止**濫用 `Any`；僅允許在接收動態外部資料的邊界使用，且必須在該邊界內立即驗證並轉為明確型別。
 - 結構化資料一律使用 `dataclass`、`TypedDict`、`NamedTuple` 或專案既有的資料驗證套件（如 Pydantic），禁止傳遞結構不明的深層巢狀 `dict`。
 
 ## 3. 語言慣例與資源管理
 
 - 檔案、網路連線、資料庫 Session、Lock 等資源一律使用 `with`（Context Manager）管理生命週期。
-- 檔案路徑操作優先使用標準庫 `pathlib.Path`，禁止手動拼接路徑字串。
+- 檔案路徑操作一律使用標準庫 `pathlib.Path`，禁止使用 `os.path` 或手動拼接路徑字串。
 - 字串格式化一律使用 f-string；但 `logging` 呼叫必須使用參數化格式（例如 `logger.info("user=%s", user_id)`），禁止在 log 呼叫中預先組裝 f-string。
-- 優先使用 list/dict/set comprehension 與 generator expression，但單行表達式過於複雜時必須改回一般迴圈以保可讀性。
+- 單層簡單轉換使用 list/dict/set comprehension 或 generator expression；超過一層巢狀或包含多組條件時，必須改寫為一般 `for` 迴圈。
 
 ## 4. 禁止的反模式（Anti-patterns）
 

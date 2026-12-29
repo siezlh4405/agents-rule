@@ -16,7 +16,7 @@
 
 - 版面配置一律使用 **Flexbox** 或 **CSS Grid**，**禁止**使用 `float` 或 `<table>` 進行版面排版。
 - 顏色、間距、字級、圓角等重複設計值，必須集中定義為 CSS Custom Properties（`--token`）或使用專案既有的 Design System / Tailwind 工具類別，禁止散落硬編碼色碼。
-- 響應式設計採用 **Mobile-First**（`@media (min-width: ...)`）；字級與間距優先使用相對單位（`rem`、`em`、`%`、`clamp()`），避免寫死固定像素寬高導致不同螢幕破版。
+- 響應式設計採用 **Mobile-First**（`@media (min-width: ...)`）；字體大小一律使用 `rem` 或 `clamp()`，容器尺寸不得寫死固定 `px` 寬高造成破版（圖示與細框線如 `1px` 除外）。
 
 ## 4. 禁止的反模式（Anti-patterns）
 

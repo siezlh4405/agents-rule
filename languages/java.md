@@ -4,12 +4,12 @@
 
 - 撰寫程式碼前，必須先檢查 `pom.xml` 或 `build.gradle` 確認目標 JDK 版本。
 - 僅可使用專案 JDK 支援的語法：
-  - **Java 17+**：值物件與 DTO 一律優先使用 `record`；適時使用 `switch` expression、Text Blocks 與 `instanceof` pattern matching。
+  - **Java 17+**：不可變值物件與 DTO 一律使用 `record`；多分支值回傳使用 `switch` expression，多行字串使用 Text Blocks，型別檢查後轉型使用 `instanceof` pattern matching。
   - **舊版 JDK（如 Java 8 / 11）**：不得使用高版本語法或 API。
 
 ## 2. 不可變性與 Null 安全
 
-- 優先設計不可變物件：不需重新賦值的欄位必須宣告為 `final`，集合回傳優先使用不可變集合（`List.of()`、`Collections.unmodifiable*`）。
+- **預設不可變**：不需重新賦值的欄位必須宣告為 `final`；不預期由呼叫端修改的集合回傳值，一律回傳不可變集合（`List.of()`、`Collections.unmodifiable*`）。
 - **集合禁止回傳 `null`**：無資料時必須回傳空集合（如 `List.of()` 或 `Collections.emptyList()`）。
 - **`Optional<T>` 使用規則**：
   - 僅作為方法回傳值使用，**禁止**用於類別欄位、方法參數或集合元素。
