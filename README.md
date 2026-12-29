@@ -10,14 +10,17 @@
 ├── base/
 │   ├── coding-general.md    # 跨語言通用寫碼與安全規範
 │   └── git.md               # Git 操作限制與 Conventional Commits 規範
+├── languages/
+│   ├── python.md            # Python 規範（PEP 8 / Type Hints / Ruff）
+│   ├── angular.md           # Angular & TypeScript 規範（Signals / RxJS）
+│   ├── java.md              # Java 規範（Effective Java / Modern JDK）
+│   └── html-css.md          # HTML & CSS 規範（Semantic / A11y / Modern CSS）
 └── templates/
     ├── .editorconfig        # 跨語言通用排版設定範本（複製到專案根目錄使用）
     ├── .prettierrc          # 前端 Prettier 排版設定範本（JS / TS / Angular / HTML / CSS）
     ├── ruff.toml            # Python Ruff Linter & Formatter 範本
     └── checkstyle.xml       # Java Checkstyle 靜態檢查範本（4 spaces / 120 chars）
 ```
-
-> 後續將依需求在 `languages/` 補充各語言／框架專屬規範。
 
 ## 專案取用方式
 
